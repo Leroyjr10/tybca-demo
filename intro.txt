@@ -1,1 +1,2 @@
 Hello,I am Leroy,Tybca student
+i am learning git and github  on Oracle VM
